@@ -3,284 +3,88 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mratyunjaya World — The Journey</title>
-    <!-- Google Fonts for Apple-like Clean Typography -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
+    <title>मेरी कहानी | Vikash Kumar</title>
     <style>
-        :root {
-            --bg-color: #000000;
-            --card-bg: rgba(255, 255, 255, 0.05);
-            --card-border: rgba(255, 255, 255, 0.1);
-            --text-primary: #f5f5f7;
-            --text-secondary: #86868b;
-            --accent-gradient: linear-gradient(135deg, #0071e3 0%, #40c9ff 100%);
-            --accent-purple: linear-gradient(135deg, #a855f7 0%, #ec4899 100%);
-        }
-
-        * {
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background-color: #f9f9f9;
             margin: 0;
             padding: 0;
-            box-sizing: border-box;
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-            -webkit-font-smoothing: antialiased;
         }
-
-        body {
-            background-color: var(--bg-color);
-            color: var(--text-primary);
-            overflow-x: hidden;
-            line-height: 1.6;
-        }
-
-        /* Apple-style Blur Navigation */
-        nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            padding: 18px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            background: rgba(0, 0, 0, 0.7);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-            z-index: 1000;
-            border-bottom: 1px solid var(--card-border);
-        }
-
-        .logo {
-            font-size: 1.2rem;
-            font-weight: 700;
-            letter-spacing: -0.5px;
-            background: var(--accent-gradient);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .nav-links a {
-            color: var(--text-secondary);
-            text-decoration: none;
-            margin-left: 25px;
-            font-size: 0.9rem;
-            font-weight: 500;
-            transition: color 0.3s ease;
-        }
-
-        .nav-links a:hover {
-            color: var(--text-primary);
-        }
-
-        /* Hero Section */
-        .hero {
-            min-height: 85vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            padding: 120px 20px 60px;
-            background: radial-gradient(circle at 50% 20%, rgba(0, 113, 227, 0.15) 0%, transparent 60%);
-        }
-
-        .badge {
-            display: inline-block;
-            padding: 6px 16px;
-            border-radius: 30px;
-            background: rgba(255, 255, 255, 0.08);
-            border: 1px solid var(--card-border);
-            font-size: 0.85rem;
-            font-weight: 600;
-            color: #40c9ff;
-            margin-bottom: 24px;
-            letter-spacing: 0.5px;
-            text-transform: uppercase;
-        }
-
-        .hero h1 {
-            font-size: clamp(2.5rem, 6vw, 4.5rem);
-            font-weight: 800;
-            letter-spacing: -1.5px;
-            line-height: 1.1;
-            margin-bottom: 20px;
-            max-width: 900px;
-        }
-
-        .hero h1 span {
-            background: var(--accent-gradient);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .hero p {
-            font-size: clamp(1.1rem, 2vw, 1.4rem);
-            color: var(--text-secondary);
-            max-width: 650px;
-            font-weight: 400;
-        }
-
-        /* Main Story Container */
-        .story-container {
-            max-width: 850px;
-            margin: 0 auto;
-            padding: 0 24px 100px;
-        }
-
-        /* Glassmorphic Paragraph Cards */
-        .story-block {
-            background: var(--card-bg);
-            border: 1px solid var(--card-border);
-            border-radius: 24px;
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #fff;
             padding: 40px;
-            margin-bottom: 40px;
-            backdrop-filter: blur(10px);
-            transition: transform 0.4s ease, border-color 0.4s ease;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
         }
-
-        .story-block:hover {
-            transform: translateY(-4px);
-            border-color: rgba(255, 255, 255, 0.25);
+        h1 {
+            color: #1a252f;
+            border-bottom: 3px solid #e74c3c;
+            padding-bottom: 10px;
         }
-
-        .story-block p {
-            font-size: 1.15rem;
-            color: #d2d2d7;
-            line-height: 1.8;
-            font-weight: 400;
+        h2 {
+            color: #2c3e50;
+            margin-top: 30px;
         }
-
-        /* Apple-style Full Width & Curved Images */
-        .image-wrapper {
-            position: relative;
-            margin: 50px 0;
-            border-radius: 24px;
-            overflow: hidden;
-            border: 1px solid var(--card-border);
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+        blockquote {
+            background: #f0f4f8;
+            border-left: 5px solid #3498db;
+            margin: 20px 0;
+            padding: 15px 20px;
+            font-style: italic;
+            font-size: 1.1em;
         }
-
-        .image-wrapper img {
-            width: 100%;
-            height: auto;
-            display: block;
-            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        ul {
+            padding-left: 20px;
         }
-
-        .image-wrapper:hover img {
-            transform: scale(1.03);
+        li {
+            margin-bottom: 10px;
         }
-
-        .image-caption {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            padding: 20px 30px;
-            background: linear-gradient(transparent, rgba(0, 0, 0, 0.9));
-            font-size: 0.9rem;
-            color: var(--text-secondary);
-        }
-
-        /* Highlight Section Header */
-        .section-title {
-            font-size: 2rem;
-            font-weight: 700;
-            margin: 60px 0 24px;
-            letter-spacing: -0.5px;
-            background: var(--accent-purple);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        /* Footer */
-        footer {
-            text-align: center;
-            padding: 60px 20px;
-            border-top: 1px solid var(--card-border);
-            color: var(--text-secondary);
-            font-size: 0.9rem;
-            background: #000;
-        }
-
-        /* Mobile Responsive Adjustments */
-        @media (max-width: 768px) {
-            .story-block {
-                padding: 24px;
-                border-radius: 18px;
-            }
-            .image-wrapper {
-                border-radius: 16px;
-                margin: 35px 0;
-            }
+        .highlight {
+            color: #e74c3c;
+            font-weight: bold;
         }
     </style>
 </head>
 <body>
 
-    <!-- Minimalist Apple Navigation -->
-    <nav>
-        <div class="logo">MRATYUNJAYA</div>
-        <div class="nav-links">
-            <a href="#story">Story</a>
-            <a href="#gallery">Gallery</a>
-        </div>
-    </nav>
+<div class="container">
+    <h1>मेरी कहानी (My Story)</h1>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="badge">Official Biography</div>
-        <h1>Unfolding The Life & Legacy of <span>Mratyunjaya</span></h1>
-        <p>Ek anokhi kahani jo sapnon, sangharsh aur safalta ko ek naye nazariye se dikhati hai.</p>
-    </section>
+    <blockquote>
+        "चंबल के साए से कॉर्पोरेट की दुनिया तक और 30 फीट गहरे नाले से जिंदगी में वापसी तक—मेरी कहानी केवल संघर्षों की नहीं, बल्कि हार न मानने की जिजीविषा की है।"
+    </blockquote>
 
-    <!-- Story Content Container -->
-    <main class="story-container" id="story">
+    <h2>1. चंबल की धरती और शुरुआती संघर्ष</h2>
+    <p>मेरा जन्म उत्तर प्रदेश में चंबल के पास के माहौल और अभावों के बीच हुआ। बचपन से ही कठिनाइयों, पारिवारिक संघर्षों और वक्त के थपेड़ों ने मुझे जीवन की जमीनी हकीकत सिखाई। इन परिस्थितियों ने मुझे वक्त से पहले परिपक्व और मजबूत बना दिया।</p>
 
-        <!-- Story Block 1 -->
-        <div class="story-block">
-            <p>
-                Yahan MS Word se apni kahani ka pehla part copy karke paste karein. Is section me aapka introductory part aayega jo reader ko kahani ke andar le jayega.
-            </p>
-        </div>
+    <h2>2. खेल, अनुशासन और कमान्डो ट्रेनिंग</h2>
+    <p>मुश्किलों के बीच भी मैंने कभी खुद को रुकने नहीं दिया:</p>
+    <ul>
+        <li><strong>अंडर-14 हॉकी:</strong> अनुशासन और टीम भावना सीखने के लिए खेल से जुड़ा और जिला स्तर तक प्रतिनिधित्व किया।</li>
+        <li><strong>आत्म-अनुशासन:</strong> खुद के दम पर कड़े शारीरिक अभ्यास और कमान्डो लेवल की ट्रेनिंग ली ताकि हर परिस्थिति से मुकाबला किया जा सके।</li>
+    </ul>
 
-        <!-- Premium Image 1 -->
-        <div class="image-wrapper" id="gallery">
-            <!-- Replace 'photo1.jpg' with your actual uploaded image name -->
-            <img src="photo1.jpg" alt="Chapter Moment">
-            <div class="image-caption">Moment #1 — Kahani ka ek yaadgaar lamha</div>
-        </div>
+    <h2>3. मौत को मात—<span class="highlight">'मृत्युंजय'</span></h2>
+    <p>जिंदगी का सबसे बड़ा टर्निंग प्वाइंट तब आया जब एक भयानक हाईवे हादसे में मेरी गाड़ी 30 फीट गहरे नाले में जा गिरी। जहाँ से इंसान का वापस बचना नामुमकिन सा लग रहा था, वहाँ से मैंने मौत को मात दी और एक नई जिंदगी के साथ वापसी की। इसी घटना ने मुझे जीवन में <strong>'मृत्युंजय'</strong> की पहचान दी।</p>
 
-        <h2 class="section-title">Naya Adhyay</h2>
+    <h2>4. कॉर्पोरेट सफर और उपलब्धियाँ</h2>
+    <ul>
+        <li><strong>पेशेवर करियर:</strong> कॉर्पोरेट और ऑपरेशन्स के क्षेत्र में समर्पित और सफल कार्य अनुभव।</li>
+        <li><strong>लेखन व साहित्य:</strong> अपनी जीवन यात्रा और अनुभवों को शब्दों में पिरोकर पुस्तक <strong>"अंदेखा संघर्ष"</strong> की रचना की।</li>
+    </ul>
 
-        <!-- Story Block 2 -->
-        <div class="story-block">
-            <p>
-                Yahan kahani ka doosra hissa paste karein. Ye dark background aur glowing elements aapki story ko ek futuristic aur high-end look dete hain.
-            </p>
-        </div>
-
-        <!-- Premium Image 2 -->
-        <div class="image-wrapper">
-            <!-- Replace 'photo2.jpg' with your second uploaded image name -->
-            <img src="photo2.jpg" alt="Life Journey">
-            <div class="image-caption">Moment #2 — Safar ki ek nayi shuruat</div>
-        </div>
-
-        <!-- Story Block 3 -->
-        <div class="story-block">
-            <p>
-                Yahan apni kahani ka aakhiri hissa ya conclusion paste karein.
-            </p>
-        </div>
-
-    </main>
-
-    <!-- Clean Footer -->
-    <footer>
-        <p>© 2026 Mratyunjaya World. All rights reserved. Designed with precision.</p>
-    </footer>
+    <h2>5. मेरा जीवन दर्शन</h2>
+    <ul>
+        <li><strong>आत्मनिर्भरता:</strong> दूसरों पर निर्भर रहने के बजाय अपनी ताकत खुद बनो।</li>
+        <li><strong>जिजीविषा:</strong> परिस्थितियाँ चाहे कितनी भी विपरीत हों, हार मत मानो।</li>
+        <li><strong>मेहनत:</strong> सच्ची लगन से काल का पहिया भी बदला जा सकता है।</li>
+    </ul>
+</div>
 
 </body>
 </html>
